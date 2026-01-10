@@ -1,0 +1,97 @@
+# IDEA - ВСЁ из .idea
+.idea/
+*.iml
+
+# Фронтенд для тестов
+index.html
+*.html
+*.css
+*.js
+
+# Конфиги с паролями
+**/application.properties
+**/application.yml
+**/application.yaml
+**/application-*.properties
+**/application-*.yml
+**/application-*.yaml
+
+# ============================================
+# Системные файлы
+# ============================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ============================================
+# Скомпилированные файлы
+# ============================================
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Maven
+target/
+**/target/
+**/pom.xml.tag
+**/pom.xml.releaseBackup
+**/pom.xml.versionsBackup
+**/pom.xml.next
+**/release.properties
+**/dependency-reduced-pom.xml
+**/buildNumber.properties
+**/.mvn/timing.properties
+**/.mvn/wrapper/maven-wrapper.jar
+
+# Логи
+*.log
+logs/
+
+# Базы данных
+*.db
+*.sql
+*.h2.db
+
+
+
+The directory C:\Users\artem\IdeaProjects is registered as a Git root, but no Git repositories were found there
+
+cd C:\Users\artem\IdeaProjects\todo
+
+# Инициализация
+git init
+
+# Добавь только нужные файлы
+git add todo/src/main/java/
+git add todo/pom.xml
+git add todo/mvnw
+git add todo/mvnw.cmd
+git add todo/.mvn/
+git add .gitignore
+git add todo/src/main/resources/application-example.properties
+
+# Проверь что добавляется
+git status
+
+# Сделай первый коммит
+git commit -m "Initial commit: Todo List REST API"
+
+# Добавь удаленный репозиторий
+git remote add origin https://github.com/ArtemBKA/todo.git
+
+# Запушь
+git branch -M main
+git push -u origin main
+
+
+
+
