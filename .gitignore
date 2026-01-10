@@ -61,37 +61,3 @@ logs/
 *.sql
 *.h2.db
 
-
-
-The directory C:\Users\artem\IdeaProjects is registered as a Git root, but no Git repositories were found there
-
-cd C:\Users\artem\IdeaProjects\todo
-
-# Инициализация
-git init
-
-# Добавь только нужные файлы
-git add todo/src/main/java/
-git add todo/pom.xml
-git add todo/mvnw
-git add todo/mvnw.cmd
-git add todo/.mvn/
-git add .gitignore
-git add todo/src/main/resources/application-example.properties
-
-# Проверь что добавляется
-git status
-
-# Сделай первый коммит
-git commit -m "Initial commit: Todo List REST API"
-
-# Добавь удаленный репозиторий
-git remote add origin https://github.com/ArtemBKA/todo.git
-
-# Запушь
-git branch -M main
-git push -u origin main
-
-
-
-
